@@ -1,28 +1,23 @@
-<table border="0" width="100%">
-  <tr>
-    <td width="80%" valign="middle">
-      <h1>Mateus Cavalheiro</h1>
-      <h3>⚡ Cibersistemas para Automação • IIoT • Desenvolvimento de Software</h3>
-      <p>
-        Construindo a ponte entre o chão de fábrica e a inteligência digital. Uno a base sólida da <b>Elétrica Industrial</b> ao desenvolvimento de <b>cibersistemas, telemetria em tempo real, IIoT e software aplicado</b> — conectando sensores, protocolos industriais e arquiteturas modernas.
-      </p>
-      <p>
-        <a href="https://mateusdossantoscavalheiro-sudo.github.io/Portifolio/">
-          <img src="https://img.shields.io/badge/PORTFÓLIO_INTERATIVO-C8FF00?style=for-the-badge&logo=vercel&logoColor=07080B" alt="Portfólio" />
-        </a>
-        <a href="https://www.linkedin.com/in/mateusdosscavalheiro/">
-          <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-        </a>
-        <a href="mailto:mateusdossantoscavalheiro@gmail.com">
-          <img src="https://img.shields.io/badge/E--MAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
-        </a>
-      </p>
-    </td>
-    <td align="center" width="20%" valign="middle">
-      <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnVqamk4MHZ6OGYyNHl5bjAwYmwwZHcxOWttdm8zZnN6b2RxN2RtbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/H9cyg4ol88KPOWIk3j/giphy.gif" width="125px" alt="GIF" />
-    </td>
-  </tr>
-</table>
+<img align="right" width="115" src="https://mateusdossantoscavalheiro-sudo.github.io/Portifolio/assets/logo/logo_pi.png" alt="Logo Mateus" />
+
+# Mateus dos Santos Cavalheiro
+### ⚡ Cibersistemas para Automação • IIoT • Desenvolvimento de Software
+
+Construindo a ponte entre o chão de fábrica e a inteligência digital. Uno a base sólida da **Elétrica Industrial** ao desenvolvimento de **cibersistemas, telemetria em tempo real, IIoT e software aplicado** — conectando sensores, protocolos industriais e arquiteturas modernas.
+
+<p>
+  <a href="https://mateusdossantoscavalheiro-sudo.github.io/Portifolio/">
+    <img src="https://img.shields.io/badge/PORTFÓLIO_INTERATIVO-C8FF00?style=for-the-badge&logo=vercel&logoColor=07080B" alt="Portfólio" />
+  </a>
+  <a href="https://www.linkedin.com/in/mateusdosscavalheiro/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mateusdossantoscavalheiro@gmail.com">
+    <img src="https://img.shields.io/badge/E--MAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+  </a>
+</p>
+
+<br clear="right" />
 
 <p align="center">
   <img width="839" height="472" alt="Banner Autoral Mateus" src="https://github.com/user-attachments/assets/18a05459-500f-41f4-95e3-07245a870016" />
