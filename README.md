@@ -13,10 +13,6 @@ Construindo a ponte entre o chão de fábrica e a inteligência digital. Uno a b
   <a href="mailto:mateusdossantoscavalheiro@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
 
-<p align="center">
-  <img width="839" height="472" alt="Banner Autoral Mateus" src="https://github.com/user-attachments/assets/18a05459-500f-41f4-95e3-07245a870016" />
-</p>
-
 ---
 
 ### 📋 Sobre Mim & Trajetória
